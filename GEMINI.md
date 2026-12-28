@@ -1,13 +1,9 @@
 # Live Tennis extension
 
-This extension gives you 24 read-only tennis tools backed by the Live Tennis
-API: live scores, upcoming matches, recent results, full match detail, current
-score, match events, in-play statistics, player search and profiles, fixtures,
-tournaments, ranking tables, per-player rankings as of a date, a 1968–2022
-results archive with player bios and career aggregates, cross-era
-head-to-heads, shot-level charting data, match-winner market prices,
-model analysis, and an API status check. Coverage: ATP, WTA, Challenger, ITF
-and juniors.
+This extension gives you read-only tennis tools backed by the Live Tennis API,
+for ATP, WTA, Challenger, ITF and juniors. They cover live and upcoming
+matches, results back to 1968, rankings, player records, in-play statistics,
+market prices and model analysis.
 
 Useful conventions:
 
@@ -22,12 +18,11 @@ Useful conventions:
 - Rankings come in two shapes: `get_rankings` lists a full published ranking
   table (ATP, WTA, ITF circuits) for any week; `get_player_rankings` answers
   "what was this player ranked on that date".
-- Tools behind a paid plan return a plain-English note naming the plan rather
-  than an error — relay it as-is. Per tool: `get_recent_results`,
-  `search_archive_matches`, `get_archive_match`, `search_archive_players`,
-  `get_archive_career` and `get_h2h` need BASIC (or any History plan);
-  `get_match_events`, `get_match_odds` and `get_rankings` need PRO;
-  `get_player_rankings`, `get_match_statistics`, `get_charting_player`,
-  `get_charting_match` and `get_match_analysis` need ULTRA. Everything else
-  (live/upcoming matches, single-match detail and score, players, fixtures,
-  tournaments, status check) works on the free tier.
+<!-- livetennisapi-mcp:plans begin (written by scripts/sync-tools.mjs from tools.manifest.json, do not edit) -->
+- The server has 25 read-only tools. A tool above the key's plan answers with a plain-English note naming the plan. Relay it as it is. Per plan:
+  - No key needed: `check_api_status`
+  - Free: `get_live_matches`, `get_upcoming_matches`, `get_match`, `get_match_score`, `search_players`, `get_player`, `get_fixtures`, `search_tournaments`, `get_tournament`
+  - Basic or any History plan: `get_recent_results`, `search_archive_matches`, `get_archive_match`, `search_archive_players`, `get_archive_career`, `get_h2h`
+  - Pro: `get_match_events`, `get_match_odds`, `get_rankings`, `player_stats`
+  - Ultra: `get_match_analysis`, `get_player_rankings`, `get_match_statistics`, `get_charting_player`, `get_charting_match`
+<!-- livetennisapi-mcp:plans end -->
