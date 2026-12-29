@@ -1,6 +1,6 @@
 {
   "name": "livetennis",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Real-time and historical tennis for Gemini CLI: live scores, upcoming matches, results back to 1968, rankings, in-play statistics, players and fixtures for ATP, WTA, Challenger, ITF and juniors via the Live Tennis API MCP server.",
   "author": "Live Tennis API <hello@livetennisapi.com>",
   "mcpServers": {
