@@ -29,9 +29,11 @@ A free key needs no card (100 requests/day):
 
 Live scores, players, fixtures and tournaments are on the free plan. Recent
 results, the 1968 to 2022 archive and head-to-heads need BASIC, or any History
-plan. Odds, match timelines, ranking tables and player records need PRO.
-In-play statistics, charting, rankings as of a date and model analysis need
-ULTRA.
+plan. Odds, match timelines, ranking tables, player records, in-play
+statistics, charting, rankings as of a date and model analysis need ULTRA.
+Odds, match timelines, ranking tables and player records were on PRO until
+30 December 2026. A Pro subscription that was active when the change took
+effect keeps these while it runs.
 
 <!-- livetennisapi-mcp:table begin (written by scripts/sync-tools.mjs from tools.manifest.json, do not edit) -->
 All 25 tools are read-only. A tool above your plan is not an error. It answers with a plain-English note naming the plan it needs.
@@ -53,10 +55,10 @@ All 25 tools are read-only. A tool above your plan is not an error. It answers w
 | `search_archive_players` | Archive player bios | Basic or any History plan |
 | `get_archive_career` | Archive career aggregates | Basic or any History plan |
 | `get_h2h` | Head-to-head | Basic or any History plan |
-| `get_match_events` | Match timeline | Pro |
-| `get_match_odds` | Match market prices | Pro |
-| `get_rankings` | Rankings listing | Pro |
-| `player_stats` | Player record and splits | Pro |
+| `get_match_events` | Match timeline | Ultra |
+| `get_match_odds` | Match market prices | Ultra |
+| `get_rankings` | Rankings listing | Ultra |
+| `player_stats` | Player record and splits | Ultra |
 | `get_match_analysis` | Model analysis | Ultra |
 | `get_player_rankings` | Player rankings as of a date | Ultra |
 | `get_match_statistics` | Match statistics | Ultra |
@@ -64,7 +66,7 @@ All 25 tools are read-only. A tool above your plan is not an error. It answers w
 | `get_charting_match` | Charting: one match, every stat family | Ultra |
 | `check_api_status` | API status and plan | No key needed |
 
-Generated from the tool list of `livetennisapi-mcp` 1.7.3.
+Generated from the tool list of `livetennisapi-mcp` 1.7.4.
 <!-- livetennisapi-mcp:table end -->
 
 ## Quotas
@@ -76,8 +78,7 @@ Generated from the tool list of `livetennisapi-mcp` 1.7.3.
 | PRO | 300 | 10,000 | $29.99/mo |
 | ULTRA | 600 | 500,000 | $99.99/mo |
 
-On a free key (100 requests/day), poll no faster than every 15 minutes; for an
-always-on dashboard, BASIC is recommended.
+On a free key (100 requests/day), poll no faster than every 15 minutes.
 
 ## Try it
 

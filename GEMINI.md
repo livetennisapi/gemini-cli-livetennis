@@ -23,6 +23,9 @@ Useful conventions:
   - No key needed: `check_api_status`
   - Free: `get_live_matches`, `get_upcoming_matches`, `get_match`, `get_match_score`, `search_players`, `get_player`, `get_fixtures`, `search_tournaments`, `get_tournament`
   - Basic or any History plan: `get_recent_results`, `search_archive_matches`, `get_archive_match`, `search_archive_players`, `get_archive_career`, `get_h2h`
-  - Pro: `get_match_events`, `get_match_odds`, `get_rankings`, `player_stats`
-  - Ultra: `get_match_analysis`, `get_player_rankings`, `get_match_statistics`, `get_charting_player`, `get_charting_match`
+  - Ultra: `get_match_events`, `get_match_odds`, `get_rankings`, `player_stats`, `get_match_analysis`, `get_player_rankings`, `get_match_statistics`, `get_charting_player`, `get_charting_match`
 <!-- livetennisapi-mcp:plans end -->
+- Match events, market prices, the rankings listing and player records moved
+  from Pro to Ultra on 30 December 2026. A Pro subscription that was active
+  when the change took effect keeps these while it runs. On a Pro key, call
+  the tool and relay its answer.
