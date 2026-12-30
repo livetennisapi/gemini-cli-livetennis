@@ -1,12 +1,24 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/livetennisapi/.github/main/profile/banner.jpg" alt="Live Tennis API" width="640">
+
 # Live Tennis — Gemini CLI extension
 
-[![ci](https://github.com/livetennisapi/gemini-cli-livetennis/actions/workflows/ci.yml/badge.svg)](https://github.com/livetennisapi/gemini-cli-livetennis/actions/workflows/ci.yml)
-[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+**Gemini CLI extension for the [Live Tennis API](https://livetennisapi.com).**
 
 Real-time and historical tennis in Gemini CLI: live scores, upcoming matches,
 results back to 1968, rankings, in-play statistics, player profiles and
 fixtures for ATP, WTA, Challenger, ITF and juniors, via the
 [Live Tennis API](https://livetennisapi.com) MCP server.
+
+[![ci](https://github.com/livetennisapi/gemini-cli-livetennis/actions/workflows/ci.yml/badge.svg)](https://github.com/livetennisapi/gemini-cli-livetennis/actions/workflows/ci.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+[**Documentation**](https://docs.livetennisapi.com) · [**Pricing**](https://livetennisapi.com/pricing) · [**Get a free API key**](https://livetennisapi.com/subscribe/free)
+
+</div>
+
+---
 
 ## Install
 
